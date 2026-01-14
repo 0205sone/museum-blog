@@ -1,0 +1,29 @@
+// prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Post {
+  id        Int      @id @default(autoincrement())
+  title     String
+  content   String?
+  image     String?
+  createdAt DateTime @default(now())
+  category    Category? @relation(fields: [categoryId], references: [id])
+  categoryId  Int?
+
+}
+
+model Category {
+  id    Int    @id @default(autoincrement())
+  name  String
+
+  
+  posts Post[]
+}

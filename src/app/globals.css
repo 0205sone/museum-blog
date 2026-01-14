@@ -1,0 +1,101 @@
+/* src/app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ■ サイト全体の強制設定 */
+/* アスタリスク(*)は「すべての要素」という意味です */
+* {
+  font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "HGS Mincho E", serif !important;
+}
+
+body {
+  background-color: #f9f9f9; /* ほんのりグレーがかった白 */
+  color: #333;               /* 文字は真っ黒ではなく濃いグレー */
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* ■ リンクの基本設定 */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.3s;
+}
+a:hover {
+  opacity: 0.7; /* ホバーで少し透明に */
+}
+
+/* ■ タイトル類：細く上品に */
+h1 {
+  font-size: 2rem;
+  font-weight: normal; /* 太字にしない */
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+  letter-spacing: 0.1em; /* 文字間隔を広げる */
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: normal;
+  margin-bottom: 10px !important;
+  color: #000 !important;
+}
+
+/* ■ 記事カード（リスト）：白いパネルのようにする */
+li {
+  background-color: #fff;
+  border: 1px solid #eee !important;
+  border-radius: 0 !important;       /* 角丸をなくしてシャープに */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.02); /* ほんのり影 */
+  padding: 25px !important;
+  margin-bottom: 20px !important;
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: translateY(-2px); /* ホバーで少し浮く */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* ■ 日付やID：小さく薄く */
+small {
+  color: #999 !important;
+  font-size: 0.8rem;
+  display: block;
+  margin-top: 10px;
+  /* 数字も明朝体だと読みにくい場合はここだけsans-serifに戻すのもありですが、今回は統一します */
+}
+
+/* ■ ボタン：美術館のチケットやキャプション風 */
+button {
+  background-color: #333 !important; /* 黒背景 */
+  color: #fff !important;
+  border-radius: 0 !important; /* 真四角 */
+  padding: 10px 25px !important;
+  letter-spacing: 0.05em;
+  border: none !important;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #555 !important;
+}
+
+/* 削除ボタンだけ赤くする（修正版） */
+button[style*="f44336"] {
+  background-color: #bf3a3a !important; 
+}
+
+/* ■ 入力フォーム：シンプルに */
+input[type="text"], textarea {
+  background-color: #fff;
+  border: 1px solid #ddd !important;
+  border-radius: 0 !important;
+  padding: 12px !important;
+  font-size: 1rem;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #333 !important;
+}

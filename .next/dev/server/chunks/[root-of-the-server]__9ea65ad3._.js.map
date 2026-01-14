@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/itigo/fuyuyasumi/src/app/api/posts/route.ts"],"sourcesContent":["// src/app/api/posts/route.ts\r\nimport { NextResponse } from 'next/server';\r\nimport { PrismaClient } from '@prisma/client';\r\n\r\nconst prisma = new PrismaClient();\r\n\r\nexport async function GET() {\r\n  const posts = await prisma.post.findMany({\r\n    orderBy: { createdAt: 'desc' },\r\n    include: { category: true }, // ★これで「カテゴリ情報」も一緒に持ってくる！\r\n  });\r\n  return NextResponse.json(posts);\r\n}"],"names":[],"mappings":";;;;AAAA,6BAA6B;AAC7B;AACA;;;AAEA,MAAM,SAAS,IAAI,sMAAY;AAExB,eAAe;IACpB,MAAM,QAAQ,MAAM,OAAO,IAAI,CAAC,QAAQ,CAAC;QACvC,SAAS;YAAE,WAAW;QAAO;QAC7B,SAAS;YAAE,UAAU;QAAK;IAC5B;IACA,OAAO,gJAAY,CAAC,IAAI,CAAC;AAC3B"}}]
+}

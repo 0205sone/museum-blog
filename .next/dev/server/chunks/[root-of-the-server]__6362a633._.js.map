@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/itigo/fuyuyasumi/src/app/api/categories/route.ts"],"sourcesContent":["// src/app/api/categories/route.ts\r\nimport { PrismaClient } from '@prisma/client';\r\nimport { NextResponse } from 'next/server';\r\n\r\nconst prisma = new PrismaClient();\r\n\r\nexport async function GET() {\r\n  try {\r\n    // カテゴリを全部取ってくる\r\n    const categories = await prisma.category.findMany();\r\n    return NextResponse.json(categories);\r\n  } catch (error) {\r\n    return NextResponse.json({ error: 'Error' }, { status: 500 });\r\n  }\r\n}"],"names":[],"mappings":";;;;AAAA,kCAAkC;AAClC;AACA;;;AAEA,MAAM,SAAS,IAAI,sMAAY;AAExB,eAAe;IACpB,IAAI;QACF,eAAe;QACf,MAAM,aAAa,MAAM,OAAO,QAAQ,CAAC,QAAQ;QACjD,OAAO,gJAAY,CAAC,IAAI,CAAC;IAC3B,EAAE,OAAO,OAAO;QACd,OAAO,gJAAY,CAAC,IAAI,CAAC;YAAE,OAAO;QAAQ,GAAG;YAAE,QAAQ;QAAI;IAC7D;AACF"}}]
+}

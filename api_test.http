@@ -1,0 +1,46 @@
+GET http://localhost:3000/api/posts
+### 投稿記事を追加するテスト
+POST http://localhost:3000/api/admin/posts
+Content-Type: application/json
+
+{
+  "title": "初めての投稿",
+  "content": "これはテスト投稿です。データベースに保存されるかな？"
+}
+
+### IDを指定して記事を1つ取得（課題の実装テスト）
+GET http://localhost:3000/api/posts/1
+
+### 記事を更新するテスト（課題：PUT実装）
+PUT http://localhost:3000/api/admin/posts/1
+Content-Type: application/json
+
+{
+  "title": "更新されたタイトル",
+  "content": "内容を書き換えました！"
+}
+
+### 記事を削除するテスト（課題：DELETE実装）
+DELETE http://localhost:3000/api/admin/posts/1
+
+### カテゴリを追加するテスト
+POST http://localhost:3000/api/admin/categories
+Content-Type: application/json
+
+{
+  "name": "プログラミング"
+}
+
+### カテゴリ一覧を取得するテスト
+GET http://localhost:3000/api/categories
+
+### カテゴリを更新するテスト（IDは自分の環境に合わせて変えてね！）
+PUT http://localhost:3000/api/admin/categories/1
+Content-Type: application/json
+
+{
+  "name": "変更後のプログラミング"
+}
+
+### カテゴリを削除するテスト
+DELETE http://localhost:3000/api/admin/categories/1

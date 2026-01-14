@@ -1,0 +1,13 @@
+{
+  "/admin/categories/page": "app/admin/categories/page.js",
+  "/admin/posts/[id]/page": "app/admin/posts/[id]/page.js",
+  "/admin/posts/new/page": "app/admin/posts/new/page.js",
+  "/admin/posts/page": "app/admin/posts/page.js",
+  "/api/admin/posts/[id]/route": "app/api/admin/posts/[id]/route.js",
+  "/api/admin/posts/route": "app/api/admin/posts/route.js",
+  "/api/categories/route": "app/api/categories/route.js",
+  "/api/posts/[id]/route": "app/api/posts/[id]/route.js",
+  "/api/posts/route": "app/api/posts/route.js",
+  "/categories/[id]/page": "app/categories/[id]/page.js",
+  "/page": "app/page.js"
+}
